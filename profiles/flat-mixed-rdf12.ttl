@@ -6,15 +6,18 @@
 @prefix sh:      <http://www.w3.org/ns/shacl#> .
 @prefix stax:    <https://w3id.org/stax/ontology#> .
 
-:flat-triples-rdfstar
+:flat-mixed-rdf12
     a dcat:DatasetSeries, rb:Profile ;
-    dcterms:identifier "flat-triples-rdfstar" ;
-    dcterms:title "Flat sequence of triples (RDF-star)"@en ;
-    dcterms:description "Flat sequence of triples (with RDF-star)"@en ;
-    rb:isSupersetOfProfile :flat-triples ;
+    dcterms:identifier "flat-mixed-rdf12" ;
+    dcterms:title "Flat sequence of triples or quads (RDF 1.2)"@en ;
+    dcterms:description "Flat sequence of triples or quads (with RDF 1.2)"@en ;
+    rb:isSupersetOfProfile 
+        :flat-mixed,
+        :flat-triples-rdf12, 
+        :flat-quads-rdf12 ;
     rb:hasDatasetShape [
         sh:targetClass rb:Dataset ;
-        sh:property lib:propFlatTripleStream, lib:propRdfStar ;
+        sh:property lib:propFlatStream, lib:propRdf12 ;
     ] ;
     rb:hasDistributionShape lib:nodeFlatDistribution
 .
