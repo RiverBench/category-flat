@@ -36,9 +36,9 @@ Benchmark category of generic tasks involving flat RDF streams (elements are eit
     - [flat-serialization-throughput (dev)](https://w3id.org/riverbench/v/dev/tasks/flat-serialization-throughput)
 - **<abbr title="For benchmark categories this property indicates profiles that belong to the category.">Has benchmark profile</abbr>**: 
     - [flat-mixed (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-mixed)
-    - [flat-mixed-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-mixed-rdfstar)
+    - [flat-mixed-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-mixed-rdf12)
     - [flat-quads (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-quads)
-    - [flat-quads-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-quads-rdfstar)
+    - [flat-quads-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-quads-rdf12)
     - [flat-triples (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-triples)
-    - [flat-triples-rdfstar (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-triples-rdfstar)
+    - [flat-triples-rdf12 (dev)](https://w3id.org/riverbench/v/dev/profiles/flat-triples-rdf12)
 
